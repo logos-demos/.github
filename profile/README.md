@@ -1,10 +1,23 @@
-# Repositories
+# The Book of We
 
-- [.github](https://github.com/logos-demos/.github) — The public organization profile and repository catalog.
-- [sudocode](https://github.com/logos-demos/sudocode) — PDF, EPUB, and KDP publishing tools for the Sudocode volumes.
-- [we-the-nameless](https://github.com/logos-demos/we-the-nameless) — A literary edition of the Bible with source texts, commentary, and publishing tools.
-- [the-book-of-we.org](https://the-book-of-we.org/) · [Website source](https://github.com/thedynamiclinker/the-book-of-we.org) · [GitHub Pages repository](https://github.com/logos-demos/logos-demos.github.io)
+*We The Nameless. A history of human minds.*
 
-## Shared publishing tools
+Begin with *Genesis* and *Exodus*. The School teaches the scripts. Old World Books puts the texts in your hands.
 
-- [logos-demos](https://github.com/thedynamiclinker/logos-demos) — General tools for publishing physical or digital books.
+[Visit the-book-of-we.org](https://the-book-of-we.org) · [See also — The Book of Us](https://github.com/the-root-enterprise)
+
+## Human minds
+
+| | Organization | Work |
+| --- | --- | --- |
+| Core | **The Book of We** | We The Nameless |
+| Stdlib | [New Human School](https://github.com/shower-shoes) | Curriculum |
+| Extern | [Old World Books](https://github.com/the-old-books) | Editions |
+
+[The Root Enterprise](https://thedynamiclinker.com/) · [LD](https://github.com/thedynamiclinker)
+
+## Public repositories
+
+- [.github](https://github.com/logos-demos/.github)
+- [the-book-of-we.github.io](https://github.com/logos-demos/logos-demos.github.io)
+- [we-the-nameless](https://github.com/logos-demos/we-the-nameless)
